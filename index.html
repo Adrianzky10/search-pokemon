@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Pokemon</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="glass">
+        <h1 class="title">SEARCH POKEMON</h1>
+        <input
+          type="search"
+          placeholder="Enter pokemon name"
+          id="searchPokemon"
+        />
+        <button onclick="fetchData()">Fetch Pokemon</button>
+
+        <div class="result">
+          <img
+            src=""
+            alt="Pokemon Sprite"
+            id="pokemonSprite"
+            style="display: none"
+          />
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
